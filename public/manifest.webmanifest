@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Doodle Rocket",
+  "short_name": "Doodle Rocket",
+  "description": "A one-thumb sketchbook arcade game. Fly through asteroid gates, collect stars, unlock ships.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf6e9",
+  "theme_color": "#fbf6e9",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/screenshots/menu.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Start screen" },
+    { "src": "/screenshots/play.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Flying through asteroid gates" }
+  ]
+}
